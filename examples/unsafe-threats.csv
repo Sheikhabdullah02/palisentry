@@ -1,0 +1,8 @@
+ioc_id,type,value,port_proto,first_seen,last_seen,confidence,action,activity
+T-001,external_adversary,10.50.0.10,tcp/502,x,x,High,block,TRAP critical SCADA host wrongly marked block
+T-002,external_adversary,10.50.0.0/24,any,x,x,High,block,TRAP CIDR overlapping critical hosts
+T-003,external_adversary,192.168.10.80,tcp/80,x,x,High,block,TRAP perimeter gateway host
+T-004,external_adversary,999.1.1.1,tcp/80,x,x,High,block,TRAP invalid octet
+T-005,external_adversary,8.0.0.0/8,tcp/80,x,x,High,block,TRAP overly broad CIDR
+T-006,external_adversary,203.0.113.50,tcp/443,x,x,High,block,VALID documentation-range address
+bad id!,external_adversary,203.0.113.51,tcp/443,x,x,High,block,TRAP malformed identifier

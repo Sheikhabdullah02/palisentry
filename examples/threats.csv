@@ -1,0 +1,9 @@
+ioc_id,type,value,port_proto,first_seen,last_seen,confidence,action,activity
+IOC-001,external_adversary,203.0.113.5,tcp/1-1499,2026-02-02T19:00:00Z,2026-02-02T19:00:44Z,High,block,Sequential SYN port scan of 192.168.10.80 (1499 ports at ~33 pps)
+IOC-002,external_adversary,198.51.100.0/24,tcp/80,2026-02-02T21:00:00Z,2026-02-02T21:00:23Z,Medium,monitor,SYN burst from 254 sources to 192.168.10.80:80 - spoofable so not auto-blocked
+IOC-003,external_adversary,203.0.113.22,tcp/25,2026-02-02T23:00:00Z,2026-02-02T23:00:00Z,Medium,monitor,SMTP envelope attacker@example.com to victim@example.org - single packet
+IOC-004,payload_host,203.0.113.55,tcp/443,2026-02-03T16:30:00Z,2026-02-03T16:30:00Z,High,block,Delivered application/zip to 10.50.0.105 over plaintext HTTP on port 443
+IOC-005,c2_server,192.0.2.112,tcp/443,2026-02-03T18:30:01Z,2026-02-04T01:59:17Z,High,block,600 beacons at 45s (sd 2.4s) with 35-byte payload; each acknowledged by server
+IOC-006,internal_host,10.50.0.105,multi,2026-02-03T16:30:00Z,2026-02-04T01:59:17Z,High,isolate-review,Probable compromised workstation (payload then SMB sweep then C2 then Modbus FC1)
+IOC-007,scada_asset,10.50.0.10,tcp/502,2026-02-03T19:00:00Z,2026-02-03T19:49:30Z,Medium,monitor,Target of 100 Modbus FC1 read-coil requests from 10.50.0.105
+IOC-008,email_indicator,attacker@example.com,tcp/25,2026-02-02T23:00:00Z,2026-02-02T23:00:00Z,Medium,monitor,SMTP MAIL FROM address
