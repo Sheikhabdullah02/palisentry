@@ -1,4 +1,4 @@
-# Palisentry
+# Palisentry: a threat intelligence blocker for Linux
 
 A Linux command-line tool that checks a computer's network connections against a list of known threats, then blocks the dangerous ones if you agree.
 
