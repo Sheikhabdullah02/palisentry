@@ -4,6 +4,8 @@ A Linux command-line tool that checks a computer's network connections against a
 
 It was designed for places where a wrong block is worse than a slow one, such as plants with industrial controllers.
 
+![A dry run: three addresses that it would block, and no changes made](dry-run.png)
+
 ## How it stays safe
 
 - **It only looks by default.** Nothing changes unless you add `--apply` and type `APPLY`.
